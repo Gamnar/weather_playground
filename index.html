@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weather Playground • Chihuahua Edition</title>
+
+  <!-- Estilos -->
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Chart.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+  <header>
+    <h1>🌤️ Weather Playground: Chihuahua Edition</h1>
+    <p class="tagline">Diagnóstico del clima por <strong>Dani</strong></p>
+  </header>
+
+  <section class="current-weather">
+    <h2>Clima actual</h2>
+
+    <div id="weather-card">
+      <img id="icon" src="assets/sun.svg" alt="weather icon">
+      <div>
+        <h3 id="temp">--°C</h3>
+        <p id="desc">Cargando...</p>
+      </div>
+    </div>
+
+    <button id="refresh">Actualizar pronóstico en vivo</button>
+  </section>
+
+  <section class="chart-section">
+    <h2>Pronóstico de 7 días</h2>
+    <canvas id="forecastChart"></canvas>
+  </section>
+
+  <footer>
+    Hecho con ☀️, nubes y un toque de magia por Dani • 2025
+  </footer>
+
+  <!-- Lógica del clima -->
+  <script src="script.js"></script>
+
+</body>
+</html>
